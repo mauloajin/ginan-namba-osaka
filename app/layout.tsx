@@ -20,6 +20,7 @@ export const metadata: Metadata = {
   },
   twitter: { card: "summary", title, description },
   robots: { index: true, follow: true },
+  verification: { google: "ayHXvvh7MAYyEd0yabm5xYrI98qeN_1bfcLkvUPkbrM" },
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
